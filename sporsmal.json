@@ -1,0 +1,298 @@
+[
+ {
+  "tekst": "Hvilket år kom Lerum Julebrus uten tilsatt sukker?",
+  "valg": [
+   "2020",
+   "2013",
+   "2006",
+   "2010"
+  ],
+  "riktig": 1,
+  "tid": 20,
+  "forklaring": "I 2013 kom varianten uten sukker."
+ },
+ {
+  "tekst": "Hvilket merke er denne glassflasken med rød brus og nisse på etiketten?",
+  "valg": [
+   "Solo",
+   "Grans",
+   "Hansa",
+   "Ringnes"
+  ],
+  "riktig": 2,
+  "tid": 15,
+  "forklaring": "Det er Hansa Julebrus.",
+  "bilde": "hansa.jpg"
+ },
+ {
+  "tekst": "Hvilket ord står på etiketten for å vise at brusen har ingen sukker?",
+  "valg": [
+   "Diet",
+   "Sukkerfri",
+   "Lett",
+   "Zero"
+  ],
+  "riktig": 1,
+  "tid": 15,
+  "forklaring": "Berentsens Julebrus rød uten sukker.",
+  "bilde": "berentsens-rod-uten-sukker.webp"
+ },
+ {
+  "tekst": "Hva står øverst på etiketten til denne Lerum-flasken?",
+  "valg": [
+   "God jul",
+   "Lett",
+   "Uten sukker",
+   "Den originale"
+  ],
+  "riktig": 3,
+  "tid": 15,
+  "forklaring": "Etiketten sier «Den originale».",
+  "bilde": "lerum.webp"
+ },
+ {
+  "tekst": "Hvilken farge har Berentsens Julebrus Appelsin?",
+  "valg": [
+   "Grønn",
+   "Oransje",
+   "Rød",
+   "Blå"
+  ],
+  "riktig": 1,
+  "tid": 15,
+  "forklaring": "Appelsinbrusen er oransje.",
+  "bilde": "berentsens-appelsin.png"
+ },
+ {
+  "tekst": "Hvilken farge har boksen til Rampebrus uten sukker?",
+  "valg": [
+   "Hvit",
+   "Rød",
+   "Svart",
+   "Gul"
+  ],
+  "riktig": 0,
+  "tid": 15,
+  "forklaring": "Den sukkerfrie boksen er hvit. Vanlig Rampebrus er rød.",
+  "bilde": "rampebrus-sukkerfri.webp"
+ },
+ {
+  "tekst": "Hvilket sted ligger bryggeriet Berentsens?",
+  "valg": [
+   "Tromsø",
+   "Molde",
+   "Egersund",
+   "Arendal"
+  ],
+  "riktig": 2,
+  "tid": 15,
+  "forklaring": "Berentsens kommer fra Egersund, siden 1895."
+ },
+ {
+  "tekst": "Hvilken butikkjede har denne røde julebrusen som eget merke?",
+  "valg": [
+   "Spar",
+   "Coop",
+   "Kiwi",
+   "Rema 1000"
+  ],
+  "riktig": 1,
+  "tid": 15,
+  "forklaring": "Coop Julebrus rød.",
+  "bilde": "coop-rod.webp"
+ },
+ {
+  "tekst": "Hvilken figur er på boksen til Rampebrus?",
+  "valg": [
+   "Julenissen",
+   "Rampenissen",
+   "Rudolf",
+   "Snømannen"
+  ],
+  "riktig": 1,
+  "tid": 15,
+  "forklaring": "Rampenissen. Berentsens lager brusen.",
+  "bilde": "rampebrus.webp"
+ },
+ {
+  "tekst": "Hvilket bryggeri lager disse røde flaskene og boksen med blå etikett?",
+  "valg": [
+   "Berentsens",
+   "Lerum",
+   "Grans",
+   "Mack"
+  ],
+  "riktig": 0,
+  "tid": 15,
+  "forklaring": "Berentsens Brygghus i Egersund.",
+  "bilde": "berentsens-rod.png"
+ },
+ {
+  "tekst": "Hvilket merke er denne julebrus-boksen?",
+  "valg": [
+   "Mack",
+   "CB",
+   "Ringnes",
+   "Hansa"
+  ],
+  "riktig": 1,
+  "tid": 15,
+  "forklaring": "Blå boks med nisse og reinsdyr er CB.",
+  "bilde": "cb.jpg"
+ },
+ {
+  "tekst": "Hvilket merke har rød brus og blå kork der det står «Super Rød»?",
+  "valg": [
+   "Solo",
+   "Hansa",
+   "Ringnes",
+   "Mack"
+  ],
+  "riktig": 0,
+  "tid": 15,
+  "forklaring": "Solo Super Rød Julebrus.",
+  "bilde": "solo.png"
+ },
+ {
+  "tekst": "Hvilken farge har korken på Lerum Julebrus uten sukker?",
+  "valg": [
+   "Blå",
+   "Hvit",
+   "Grønn",
+   "Rød"
+  ],
+  "riktig": 0,
+  "tid": 15,
+  "forklaring": "Sukkerfri Lerum har blå kork. Den originale har rød.",
+  "bilde": "lerum-uten-sukker.webp"
+ },
+ {
+  "tekst": "Hva reddet Lerum-julebrusen etter at Lerum sluttet med brusproduksjon i 2006?",
+  "valg": [
+   "En ny eier",
+   "Ingenting, den forsvant",
+   "Et nytt bryggeri",
+   "Et opprop fra julebrusvennene"
+  ],
+  "riktig": 3,
+  "tid": 20,
+  "forklaring": "Oppropet fikk julebrusen tilbake."
+ },
+ {
+  "tekst": "Hvilket sted står det på etiketten til denne brune julebrusen?",
+  "valg": [
+   "Egersund",
+   "Molde",
+   "Arendal",
+   "Tromsø"
+  ],
+  "riktig": 2,
+  "tid": 15,
+  "forklaring": "Arendals Bryggeri, siden 1839.",
+  "bilde": "arendals.jpg"
+ },
+ {
+  "tekst": "Hvilket merke er denne gylne brusen med grønn etikett?",
+  "valg": [
+   "Hamar og Lillehammer",
+   "Sørlands Julebrus",
+   "Mack Julebrus",
+   "Arendals Julebrus"
+  ],
+  "riktig": 1,
+  "tid": 20,
+  "forklaring": "Sørlands Julebrus lages av Berentsens.",
+  "bilde": "sorlands.png"
+ },
+ {
+  "tekst": "Hvilket brusmerke har laget denne rosa-blå boksen med «zero sugar»?",
+  "valg": [
+   "Solo",
+   "Sprite",
+   "Pepsi",
+   "Fanta"
+  ],
+  "riktig": 3,
+  "tid": 15,
+  "forklaring": "Fanta Zero Sugar Rød Julebrus.",
+  "bilde": "fanta.jpg"
+ },
+ {
+  "tekst": "Hvilken smak har Rudolf & Nissemors julebrus?",
+  "valg": [
+   "Bringebær",
+   "Mandarin",
+   "Lakris",
+   "Eple"
+  ],
+  "riktig": 1,
+  "tid": 15,
+  "forklaring": "Etiketten sier mandarinsmak.",
+  "bilde": "nissemor.jpg"
+ },
+ {
+  "tekst": "Hva er avbildet på etiketten til Grans Julebrus?",
+  "valg": [
+   "Reinsdyr",
+   "Snømann",
+   "Stjerne",
+   "Gran"
+  ],
+  "riktig": 1,
+  "tid": 20,
+  "forklaring": "Se godt etter: en snømann.",
+  "bilde": "grans.png"
+ },
+ {
+  "tekst": "Hvilken farge har brusen fra Hamar og Lillehammer?",
+  "valg": [
+   "Gyllen/brun",
+   "Blå",
+   "Grønn",
+   "Rød"
+  ],
+  "riktig": 0,
+  "tid": 15,
+  "forklaring": "Hamar og Lillehammer er en brun/gyllen julebrus.",
+  "bilde": "hamar.png"
+ },
+ {
+  "tekst": "Hva står det på etiketten til denne Mack-flasken?",
+  "valg": [
+   "Lett Julebrus",
+   "Original Julebrus",
+   "God Julebrus",
+   "Rød Julebrus"
+  ],
+  "riktig": 2,
+  "tid": 20,
+  "forklaring": "Mack «God Julebrus».",
+  "bilde": "mack.webp"
+ },
+ {
+  "tekst": "Hvilket merke har rød brus, rød kork og grønn etikett?",
+  "valg": [
+   "Lerum",
+   "Ringnes",
+   "Coop",
+   "Hansa"
+  ],
+  "riktig": 1,
+  "tid": 15,
+  "forklaring": "Det er Ringnes Julebrus rød.",
+  "bilde": "ringnes.png"
+ },
+ {
+  "tekst": "Hvilke to navn står på etiketten til denne røde brusen fra Oskar Sylte?",
+  "valg": [
+   "Nissen & Reinen",
+   "Rampen & Nissen",
+   "Rudolf & Nissemor",
+   "Rudolf & Nissen"
+  ],
+  "riktig": 3,
+  "tid": 20,
+  "forklaring": "Rudolf & Nissen. Gul variant heter Rudolf & Nissemor.",
+  "bilde": "sylte.webp"
+ }
+]
