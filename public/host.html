@@ -5,17 +5,21 @@
 const app=document.getElementById('app');let S=null,adr=[],tick=null;
 fetch('/api/info').then(r=>r.json()).then(j=>{adr=location.hostname==='localhost'?j.adresser:[location.origin];draw()});
 const KEY=new URLSearchParams(location.search).get('key')||'';
-const post=(u)=>fetch(u,{method:'POST',body:'{}',headers:{'x-key':KEY}}).then(r=>{if(r.status===403)alert('Feil vertsnøkkel. Åpne host.html?key=DINNØKKEL')});
-const es=new EventSource('/events?rolle=host');es.onmessage=e=>{S=JSON.parse(e.data);draw()};
+const post=(u)=>fetch(u,{method:'POST',body:'{}',headers:{'x-key':KEY}}).then(async r=>{if(!r.ok){const j=await r.json().catch(()=>({}));alert(j.feil||'Noe gikk galt');}poll()});
+let last='';
+function take(j){const t=JSON.stringify(j);if(t===last)return;last=t;S=j;draw()}
+function poll(){fetch('/api/state?rolle=host').then(r=>r.json()).then(take).catch(()=>{})}
+setInterval(poll,1000);
+const es=new EventSource('/events?rolle=host');es.onmessage=e=>take(JSON.parse(e.data));
 const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 function brett(n){return S.brett.slice(0,n).map(p=>`<div class="rad"><span>${esc(p.navn)}</span><span>${p.poeng}</span></div>`).join('')}
 function draw(){
  if(!S)return;clearInterval(tick);let h='';
  if(S.phase==='lobby'){
-  h=`<h1 class="stor">🎄 Julebrus-quiz 🥤</h1><p>Koble mobilen til samme Wi-Fi og åpne:</p>
+  h=`<h1 class="stor">🎄 Julebrus-quiz 🥤</h1><p><button onclick="post('/api/neste')">Start quizen ▶</button></p><p>Koble mobilen til samme Wi-Fi og åpne:</p>
   ${adr.map(a=>`<div class="kode">${a}</div>`).join('')||'<div class="kode">Finner ikke adresse</div>'}
   <h2>Spillere (${S.spillere.length})</h2><div>${S.spillere.map(n=>`<span class="navn">${esc(n)}</span>`).join('')||'Venter på spillere…'}</div>
-  <p><button onclick="post('/api/neste')">Start quizen ▶</button></p>`;
+`;
  }else if(S.phase==='question'||S.phase==='reveal'){
   const q=S.q,rev=S.phase==='reveal';
   h=`<div>Spørsmål ${S.nr} av ${S.antall} · ${S.svart}/${S.spillere.length} har svart</div>
