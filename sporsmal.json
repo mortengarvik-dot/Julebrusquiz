@@ -1,1 +1,290 @@
-
+[
+ {
+  "tekst": "Hvilken farge har korken på Lerum Julebrus uten sukker?",
+  "valg": [
+   "Hvit",
+   "Grønn",
+   "Blå",
+   "Rød"
+  ],
+  "riktig": 2,
+  "tid": 15,
+  "forklaring": "Sukkerfri Lerum har blå kork. Den originale har rød."
+ },
+ {
+  "tekst": "Hvilke to navn står på etiketten til den røde julebrusen fra Oskar Sylte?",
+  "valg": [
+   "Rampen & Nissen",
+   "Nissen & Reinen",
+   "Rudolf & Nissen",
+   "Rudolf & Nissemor"
+  ],
+  "riktig": 2,
+  "tid": 20,
+  "forklaring": "Rudolf & Nissen. Gul mandarinbrus heter Rudolf & Nissemor."
+ },
+ {
+  "tekst": "Hva reddet Lerum-julebrusen etter at Lerum sluttet med brusproduksjon i 2006?",
+  "valg": [
+   "Et opprop fra julebrusvennene",
+   "Et nytt bryggeri",
+   "En ny eier",
+   "Ingenting, den forsvant"
+  ],
+  "riktig": 0,
+  "tid": 20,
+  "forklaring": "Oppropet fikk julebrusen tilbake."
+ },
+ {
+  "tekst": "Hvilken smak har Rudolf & Nissemors julebrus?",
+  "valg": [
+   "Bringebær",
+   "Eple",
+   "Mandarin",
+   "Lakris"
+  ],
+  "riktig": 2,
+  "tid": 15,
+  "forklaring": "Mandarin. Fra Oskar Sylte."
+ },
+ {
+  "tekst": "Hvilket merke lager julebrus i blå boks med nisse og reinsdyr på sleden?",
+  "valg": [
+   "Hansa",
+   "Mack",
+   "CB",
+   "Ringnes"
+  ],
+  "riktig": 2,
+  "tid": 15,
+  "forklaring": "CB Julebrus."
+ },
+ {
+  "tekst": "Hvilken farge har boksen til Rampebrus uten sukker?",
+  "valg": [
+   "Rød",
+   "Gul",
+   "Svart",
+   "Hvit"
+  ],
+  "riktig": 3,
+  "tid": 15,
+  "forklaring": "Den sukkerfrie boksen er hvit. Vanlig Rampebrus er rød."
+ },
+ {
+  "tekst": "Hvilket kjent brusmerke har laget en rød «Zero Sugar»-julebrus?",
+  "valg": [
+   "Pepsi",
+   "Fun Light",
+   "Fanta",
+   "Sprite"
+  ],
+  "riktig": 2,
+  "tid": 15,
+  "forklaring": "Fanta Zero Sugar Rød Julebrus."
+ },
+ {
+  "tekst": "Hvilket brusmerke var Oskar Sylte med å grunnlegge i 1934?",
+  "valg": [
+   "Ringnes",
+   "Solo",
+   "Fanta",
+   "Hansa"
+  ],
+  "riktig": 1,
+  "tid": 20,
+  "forklaring": "Oskar Sylte fra Molde var med å grunnlegge Solo."
+ },
+ {
+  "tekst": "Hva står øverst på etiketten til Lerum-julebrusen med sukker?",
+  "valg": [
+   "Lett",
+   "Den originale",
+   "Uten sukker",
+   "God jul"
+  ],
+  "riktig": 1,
+  "tid": 15,
+  "forklaring": "Etiketten sier «Den originale»."
+ },
+ {
+  "tekst": "Hvilket år ble Arendals Bryggeri grunnlagt?",
+  "valg": [
+   "1839",
+   "1929",
+   "1877",
+   "1895"
+  ],
+  "riktig": 0,
+  "tid": 20,
+  "forklaring": "Arendals Bryggeri har historie tilbake til 1839."
+ },
+ {
+  "tekst": "Hvilket år kom Lerum Julebrus uten tilsatt sukker?",
+  "valg": [
+   "2006",
+   "2013",
+   "2020",
+   "2010"
+  ],
+  "riktig": 1,
+  "tid": 20,
+  "forklaring": "I 2013 kom varianten uten sukker."
+ },
+ {
+  "tekst": "Hvilket sted ligger bryggeriet Berentsens?",
+  "valg": [
+   "Arendal",
+   "Molde",
+   "Tromsø",
+   "Egersund"
+  ],
+  "riktig": 3,
+  "tid": 15,
+  "forklaring": "Berentsens kommer fra Egersund, siden 1895."
+ },
+ {
+  "tekst": "Hvilket merke lager «Super Rød Julebrus» med blå kork?",
+  "valg": [
+   "Ringnes",
+   "Mack",
+   "Hansa",
+   "Solo"
+  ],
+  "riktig": 3,
+  "tid": 15,
+  "forklaring": "Solo Super Rød Julebrus."
+ },
+ {
+  "tekst": "Hvilken figur er på boksen til Rampebrus?",
+  "valg": [
+   "Julenissen",
+   "Rampenissen",
+   "Snømannen",
+   "Rudolf"
+  ],
+  "riktig": 1,
+  "tid": 15,
+  "forklaring": "Rampenissen."
+ },
+ {
+  "tekst": "Hvilken farge har Berentsens Julebrus Appelsin?",
+  "valg": [
+   "Rød",
+   "Grønn",
+   "Blå",
+   "Oransje"
+  ],
+  "riktig": 3,
+  "tid": 15,
+  "forklaring": "Appelsinbrusen er oransje."
+ },
+ {
+  "tekst": "Hvilken farge har julebrusen fra Hamar og Lillehammer?",
+  "valg": [
+   "Grønn",
+   "Rød",
+   "Blå",
+   "Gyllen/brun"
+  ],
+  "riktig": 3,
+  "tid": 15,
+  "forklaring": "Brun/gyllen julebrus."
+ },
+ {
+  "tekst": "Hvilken butikkjede har Coop Julebrus som eget merke?",
+  "valg": [
+   "Spar",
+   "Rema 1000",
+   "Kiwi",
+   "Coop"
+  ],
+  "riktig": 3,
+  "tid": 15,
+  "forklaring": "Coop Julebrus rød."
+ },
+ {
+  "tekst": "Hvilken farge har korken på Grans Julebrus?",
+  "valg": [
+   "Hvit",
+   "Rød",
+   "Blå",
+   "Gul"
+  ],
+  "riktig": 1,
+  "tid": 15,
+  "forklaring": "Grans har rød kork."
+ },
+ {
+  "tekst": "Hvilket år ble Mack-bryggeriet i Tromsø startet?",
+  "valg": [
+   "1929",
+   "1877",
+   "1895",
+   "1839"
+  ],
+  "riktig": 1,
+  "tid": 20,
+  "forklaring": "Ludwig Markus Mack startet bryggeriet i 1877."
+ },
+ {
+  "tekst": "Hvilket ord står på etiketten til Berentsens røde julebrus uten sukker?",
+  "valg": [
+   "Diet",
+   "Sukkerfri",
+   "Lett",
+   "Zero"
+  ],
+  "riktig": 1,
+  "tid": 15,
+  "forklaring": "Det står «Sukkerfri»."
+ },
+ {
+  "tekst": "Hvilken farge har korken på Ringnes Julebrus rød?",
+  "valg": [
+   "Blå",
+   "Rød",
+   "Hvit",
+   "Grønn"
+  ],
+  "riktig": 1,
+  "tid": 15,
+  "forklaring": "Ringnes har rød kork."
+ },
+ {
+  "tekst": "Hvilket av disse merkene har røtter i Bergen?",
+  "valg": [
+   "Mack",
+   "Arendals",
+   "Berentsens",
+   "Hansa"
+  ],
+  "riktig": 3,
+  "tid": 20,
+  "forklaring": "Hansa kommer fra Bergen. Mack fra Tromsø, Arendals fra Arendal og Berentsens fra Egersund."
+ },
+ {
+  "tekst": "Hvilket bryggeri lager Sørlands Julebrus?",
+  "valg": [
+   "Mack",
+   "Lerum",
+   "Berentsens",
+   "Arendals"
+  ],
+  "riktig": 2,
+  "tid": 20,
+  "forklaring": "Berentsens Brygghus."
+ },
+ {
+  "tekst": "Hva heter Mack sin julebrus (navnet på etiketten)?",
+  "valg": [
+   "God Julebrus",
+   "Lett Julebrus",
+   "Rød Julebrus",
+   "Original Julebrus"
+  ],
+  "riktig": 0,
+  "tid": 20,
+  "forklaring": "Mack «God Julebrus»."
+ }
+]
