@@ -1,0 +1,31 @@
+<!doctype html><html lang="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Julebrus-quiz</title><link rel="stylesheet" href="stil.css"></head><body class="mobil">
+<div class="wrap" id="app"></div><script src="snow.js"></script>
+<script>
+const app=document.getElementById('app');let S=null,id=localStorage.getItem('jb-id'),es=null,feil='';
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+async function join(navn){
+ const r=await fetch('/api/join',{method:'POST',body:JSON.stringify({navn,id})});const j=await r.json();
+ if(j.feil){feil=j.feil;return draw()}
+ id=j.id;localStorage.setItem('jb-id',id);feil='';connect();
+}
+function connect(){es=new EventSource('/events?id='+id);es.onmessage=e=>take(JSON.parse(e.data))}
+let last='';
+function take(j){const t=JSON.stringify(j);if(t===last)return;last=t;S=j;if(S.phase!=='lobby'&&!S.meg){localStorage.removeItem('jb-id');id=null;S=null;feil='Spillet har startet';}draw()}
+setInterval(()=>{if(id)fetch('/api/state?id='+id).then(r=>r.json()).then(take).catch(()=>{})},1000);
+function svar(i){fetch('/api/svar',{method:'POST',body:JSON.stringify({id,valg:i})}).then(()=>fetch('/api/state?id='+id).then(r=>r.json()).then(take))}
+function draw(){
+ let h='';
+ if(!id||!S){h=`<h1>🎄 Julebrus-quiz</h1><p>Hva heter du?</p><input id="n" maxlength="14" placeholder="Navn"><p><button onclick="join(document.getElementById('n').value)">Bli med</button></p><p>${esc(feil)}</p>`}
+ else if(S.phase==='lobby')h=`<h1>Hei ${esc(S.meg.navn)}! 🎅</h1><p>Venter på at quizen starter…</p>`;
+ else if(S.phase==='question'){
+  if(S.meg.svar!==null)h=`<h1>Svar sendt ✔</h1><p>Venter på de andre…</p>`;
+  else h=`<p>Spørsmål ${S.nr}/${S.antall}</p><div class="valg">${S.q.valg.map((v,i)=>`<button class="v v${i}" onclick="svar(${i})">${['▲','◆','●','■'][i]}<br>${esc(v)}</button>`).join('')}</div>`;
+ }else if(S.phase==='reveal'){
+  const ok=S.meg.svar===S.riktig;
+  h=`<h1>${S.meg.svar===null?'⏰ Ikke svart':ok?'✅ Riktig!':'❌ Feil'}</h1><p style="font-size:28px">${ok?'+'+S.meg.sist+' poeng':''}</p><p>Du har ${S.meg.poeng} poeng · plass ${S.plass}</p>`;
+ }else h=`<h1>🏆 Ferdig!</h1><p style="font-size:28px">Du ble nr. ${S.plass} med ${S.meg.poeng} poeng</p>`;
+ app.innerHTML=h;
+}
+if(id){connect()}draw();
+</script></body></html>

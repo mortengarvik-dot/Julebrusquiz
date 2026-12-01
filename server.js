@@ -71,7 +71,7 @@ const json = (res, o, c = 200) => { res.writeHead(c, { 'Content-Type': 'applicat
 http.createServer(async (req, res) => {
   const u = new URL(req.url, 'http://x');
   if (u.pathname === '/events') {
-    res.writeHead(200, { 'Content-Type': 'text/event-stream', 'Cache-Control': 'no-cache', Connection: 'keep-alive' });
+    res.writeHead(200, { 'Content-Type': 'text/event-stream', 'Cache-Control': 'no-cache, no-transform', Connection: 'keep-alive', 'X-Accel-Buffering': 'no' });
     const id = u.searchParams.get('id');
     if (u.searchParams.get('rolle') === 'host') { clients.host.add(res); res.write(`data: ${JSON.stringify(stateFor('host'))}\n\n`); req.on('close', () => clients.host.delete(res)); }
     else { clients.players.set(id, res); res.write(`data: ${JSON.stringify(stateFor('player', id))}\n\n`); req.on('close', () => { if (clients.players.get(id) === res) clients.players.delete(id); }); }
@@ -106,6 +106,10 @@ http.createServer(async (req, res) => {
     }
     if (u.pathname === '/api/nullstill') { clearTimeout(G.timer); reset(); push(); return json(res, { ok: true }); }
     return json(res, {}, 404);
+  }
+  if (u.pathname === '/api/state') {
+    const id = u.searchParams.get('id');
+    return json(res, stateFor(u.searchParams.get('rolle') === 'host' ? 'host' : 'player', id));
   }
   if (u.pathname === '/api/info') {
     const ips = Object.values(os.networkInterfaces()).flat().filter(i => i.family === 'IPv4' && !i.internal).map(i => i.address);
