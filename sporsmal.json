@@ -9,7 +9,8 @@
   ],
   "riktig": 2,
   "tid": 15,
-  "forklaring": "Sukkerfri Lerum har blå kork. Den originale har rød."
+  "forklaring": "Sukkerfri Lerum har blå kork. Den originale har rød.",
+  "bilde": "q01.svg"
  },
  {
   "tekst": "Hvilke to navn står på etiketten til den røde julebrusen fra Oskar Sylte?",
@@ -21,7 +22,8 @@
   ],
   "riktig": 2,
   "tid": 20,
-  "forklaring": "Rudolf & Nissen. Gul mandarinbrus heter Rudolf & Nissemor."
+  "forklaring": "Rudolf & Nissen. Gul mandarinbrus heter Rudolf & Nissemor.",
+  "bilde": "q02.svg"
  },
  {
   "tekst": "Hva reddet Lerum-julebrusen etter at Lerum sluttet med brusproduksjon i 2006?",
@@ -33,7 +35,8 @@
   ],
   "riktig": 0,
   "tid": 20,
-  "forklaring": "Oppropet fikk julebrusen tilbake."
+  "forklaring": "Oppropet fikk julebrusen tilbake.",
+  "bilde": "q03.svg"
  },
  {
   "tekst": "Hvilken smak har Rudolf & Nissemors julebrus?",
@@ -45,7 +48,8 @@
   ],
   "riktig": 2,
   "tid": 15,
-  "forklaring": "Mandarin. Fra Oskar Sylte."
+  "forklaring": "Mandarin. Fra Oskar Sylte.",
+  "bilde": "q04.svg"
  },
  {
   "tekst": "Hvilket merke lager julebrus i blå boks med nisse og reinsdyr på sleden?",
@@ -57,7 +61,8 @@
   ],
   "riktig": 2,
   "tid": 15,
-  "forklaring": "CB Julebrus."
+  "forklaring": "CB Julebrus.",
+  "bilde": "q05.svg"
  },
  {
   "tekst": "Hvilken farge har boksen til Rampebrus uten sukker?",
@@ -69,7 +74,8 @@
   ],
   "riktig": 3,
   "tid": 15,
-  "forklaring": "Den sukkerfrie boksen er hvit. Vanlig Rampebrus er rød."
+  "forklaring": "Den sukkerfrie boksen er hvit. Vanlig Rampebrus er rød.",
+  "bilde": "q06.svg"
  },
  {
   "tekst": "Hvilket kjent brusmerke har laget en rød «Zero Sugar»-julebrus?",
@@ -81,7 +87,8 @@
   ],
   "riktig": 2,
   "tid": 15,
-  "forklaring": "Fanta Zero Sugar Rød Julebrus."
+  "forklaring": "Fanta Zero Sugar Rød Julebrus.",
+  "bilde": "q07.svg"
  },
  {
   "tekst": "Hvilket brusmerke var Oskar Sylte med å grunnlegge i 1934?",
@@ -93,7 +100,8 @@
   ],
   "riktig": 1,
   "tid": 20,
-  "forklaring": "Oskar Sylte fra Molde var med å grunnlegge Solo."
+  "forklaring": "Oskar Sylte fra Molde var med å grunnlegge Solo.",
+  "bilde": "q08.svg"
  },
  {
   "tekst": "Hva står øverst på etiketten til Lerum-julebrusen med sukker?",
@@ -105,7 +113,8 @@
   ],
   "riktig": 1,
   "tid": 15,
-  "forklaring": "Etiketten sier «Den originale»."
+  "forklaring": "Etiketten sier «Den originale».",
+  "bilde": "q09.svg"
  },
  {
   "tekst": "Hvilket år ble Arendals Bryggeri grunnlagt?",
@@ -117,7 +126,8 @@
   ],
   "riktig": 0,
   "tid": 20,
-  "forklaring": "Arendals Bryggeri har historie tilbake til 1839."
+  "forklaring": "Arendals Bryggeri har historie tilbake til 1839.",
+  "bilde": "q10.svg"
  },
  {
   "tekst": "Hvilket år kom Lerum Julebrus uten tilsatt sukker?",
@@ -129,7 +139,8 @@
   ],
   "riktig": 1,
   "tid": 20,
-  "forklaring": "I 2013 kom varianten uten sukker."
+  "forklaring": "I 2013 kom varianten uten sukker.",
+  "bilde": "q11.svg"
  },
  {
   "tekst": "Hvilket sted ligger bryggeriet Berentsens?",
@@ -141,7 +152,8 @@
   ],
   "riktig": 3,
   "tid": 15,
-  "forklaring": "Berentsens kommer fra Egersund, siden 1895."
+  "forklaring": "Berentsens kommer fra Egersund, siden 1895.",
+  "bilde": "q12.svg"
  },
  {
   "tekst": "Hvilket merke lager «Super Rød Julebrus» med blå kork?",
@@ -153,7 +165,8 @@
   ],
   "riktig": 3,
   "tid": 15,
-  "forklaring": "Solo Super Rød Julebrus."
+  "forklaring": "Solo Super Rød Julebrus.",
+  "bilde": "q13.svg"
  },
  {
   "tekst": "Hvilken figur er på boksen til Rampebrus?",
@@ -165,7 +178,8 @@
   ],
   "riktig": 1,
   "tid": 15,
-  "forklaring": "Rampenissen."
+  "forklaring": "Rampenissen.",
+  "bilde": "q14.svg"
  },
  {
   "tekst": "Hvilken farge har Berentsens Julebrus Appelsin?",
@@ -177,7 +191,8 @@
   ],
   "riktig": 3,
   "tid": 15,
-  "forklaring": "Appelsinbrusen er oransje."
+  "forklaring": "Appelsinbrusen er oransje.",
+  "bilde": "q15.svg"
  },
  {
   "tekst": "Hvilken farge har julebrusen fra Hamar og Lillehammer?",
@@ -189,7 +204,8 @@
   ],
   "riktig": 3,
   "tid": 15,
-  "forklaring": "Brun/gyllen julebrus."
+  "forklaring": "Brun/gyllen julebrus.",
+  "bilde": "q16.svg"
  },
  {
   "tekst": "Hvilken butikkjede har Coop Julebrus som eget merke?",
@@ -201,7 +217,8 @@
   ],
   "riktig": 3,
   "tid": 15,
-  "forklaring": "Coop Julebrus rød."
+  "forklaring": "Coop Julebrus rød.",
+  "bilde": "q17.svg"
  },
  {
   "tekst": "Hvilken farge har korken på Grans Julebrus?",
@@ -213,7 +230,8 @@
   ],
   "riktig": 1,
   "tid": 15,
-  "forklaring": "Grans har rød kork."
+  "forklaring": "Grans har rød kork.",
+  "bilde": "q18.svg"
  },
  {
   "tekst": "Hvilket år ble Mack-bryggeriet i Tromsø startet?",
@@ -225,7 +243,8 @@
   ],
   "riktig": 1,
   "tid": 20,
-  "forklaring": "Ludwig Markus Mack startet bryggeriet i 1877."
+  "forklaring": "Ludwig Markus Mack startet bryggeriet i 1877.",
+  "bilde": "q19.svg"
  },
  {
   "tekst": "Hvilket ord står på etiketten til Berentsens røde julebrus uten sukker?",
@@ -237,7 +256,8 @@
   ],
   "riktig": 1,
   "tid": 15,
-  "forklaring": "Det står «Sukkerfri»."
+  "forklaring": "Det står «Sukkerfri».",
+  "bilde": "q20.svg"
  },
  {
   "tekst": "Hvilken farge har korken på Ringnes Julebrus rød?",
@@ -249,7 +269,8 @@
   ],
   "riktig": 1,
   "tid": 15,
-  "forklaring": "Ringnes har rød kork."
+  "forklaring": "Ringnes har rød kork.",
+  "bilde": "q21.svg"
  },
  {
   "tekst": "Hvilket av disse merkene har røtter i Bergen?",
@@ -261,7 +282,8 @@
   ],
   "riktig": 3,
   "tid": 20,
-  "forklaring": "Hansa kommer fra Bergen. Mack fra Tromsø, Arendals fra Arendal og Berentsens fra Egersund."
+  "forklaring": "Hansa kommer fra Bergen. Mack fra Tromsø, Arendals fra Arendal og Berentsens fra Egersund.",
+  "bilde": "q22.svg"
  },
  {
   "tekst": "Hvilket bryggeri lager Sørlands Julebrus?",
@@ -273,7 +295,8 @@
   ],
   "riktig": 2,
   "tid": 20,
-  "forklaring": "Berentsens Brygghus."
+  "forklaring": "Berentsens Brygghus.",
+  "bilde": "q23.svg"
  },
  {
   "tekst": "Hva heter Mack sin julebrus (navnet på etiketten)?",
@@ -285,6 +308,7 @@
   ],
   "riktig": 0,
   "tid": 20,
-  "forklaring": "Mack «God Julebrus»."
+  "forklaring": "Mack «God Julebrus».",
+  "bilde": "q24.svg"
  }
 ]
